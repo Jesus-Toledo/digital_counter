@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    font-family: "Noto Sans", sans-serif;
+    line-height: 1.5;
+    color: #F5F7FA;
+}
+header {
+    height: 70px;
+    background-color: #34495E;
+    
+    & h1 {
+        text-align: center;
+        color: #ECF0F1;
+    }
+
+}
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+
+    & .box {
+        background-color: #BDC3C7;
+        margin: 0 auto;
+        padding: 10px;
+        height: 60px;
+        width: 250px;
+        border: 1px solid #ECF0F1;
+        border-radius: 10px;
+        font-size: 50px;
+        font-weight: bold;
+        color: #34495E;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    & .buttons {
+        margin: 0 auto;
+        padding: 10px;
+
+        & button {
+            color: #FFF;        
+            border: none;
+            width: 150px;
+            display: inline-block;
+            padding: 12px 24px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        & button:nth-child(1), button:nth-child(2) {
+            background-color: #3498DB;
+
+            &:hover {
+                background-color: #2980B9;
+            }
+        }
+
+        & button:nth-child(3) {
+            background-color: #E74C3C;
+
+            &:hover {
+                background-color: #C0392B;
+            }
+        }
+    }
+}
